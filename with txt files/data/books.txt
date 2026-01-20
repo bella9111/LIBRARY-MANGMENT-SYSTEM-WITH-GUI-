@@ -1,0 +1,3 @@
+B001|The Java Handbook|J. Gosling|Programming|A guide to Java programming|2020|RESERVED
+B002|Data Structures 101|A. Data|Computer Science|Introductory data structures|2018|RESERVED
+B003|The Great Library|M. Bookman|Fiction|A novel about a magical library|2023|AVAILABLE
